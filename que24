@@ -1,0 +1,23 @@
+
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+     Scanner sc=new Scanner(System.in);
+       
+        int a=sc.nextInt();
+      
+        if(a>=75 && a<=100){
+            System.out.println("battery full");        
+        }
+       else if(a>=50 && a<75){
+            System.out.println("consumed");}
+            
+            else if(a>0 && a<50){
+            System.out.println("low battery");}
+        else{
+            System.out.println(" out of range ");}
+        
+        }
+        }
+        
+    
