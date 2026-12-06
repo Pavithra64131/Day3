@@ -1,0 +1,14 @@
+import java .util.*;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int p=1764;
+        if(n==p){
+            System.out.println("LOGGIN  SUCCESSFULL.");
+        }
+        else{
+        System.out.println("SOMETHING WRONG ENTER CORRECT PIN.");
+        }
+    }
+}
